@@ -537,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/MithranMurugavel/LeetCode/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/MithranMurugavel/LeetCode/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/MithranMurugavel/LeetCode/tree/master/0184-department-highest-salary) |
+| [0196-delete-duplicate-emails](https://github.com/MithranMurugavel/LeetCode/tree/master/0196-delete-duplicate-emails) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/MithranMurugavel/LeetCode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0607-sales-person](https://github.com/MithranMurugavel/LeetCode/tree/master/0607-sales-person) |
 | [0619-biggest-single-number](https://github.com/MithranMurugavel/LeetCode/tree/master/0619-biggest-single-number) |
