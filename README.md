@@ -542,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/MithranMurugavel/LeetCode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0607-sales-person](https://github.com/MithranMurugavel/LeetCode/tree/master/0607-sales-person) |
 | [0619-biggest-single-number](https://github.com/MithranMurugavel/LeetCode/tree/master/0619-biggest-single-number) |
+| [1084-sales-analysis-iii](https://github.com/MithranMurugavel/LeetCode/tree/master/1084-sales-analysis-iii) |
 | [1136-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/MithranMurugavel/LeetCode/tree/master/1136-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1161-project-employees-i](https://github.com/MithranMurugavel/LeetCode/tree/master/1161-project-employees-i) |
 | [1407-top-travellers](https://github.com/MithranMurugavel/LeetCode/tree/master/1407-top-travellers) |
