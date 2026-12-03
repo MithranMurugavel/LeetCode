@@ -546,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1084-sales-analysis-iii](https://github.com/MithranMurugavel/LeetCode/tree/master/1084-sales-analysis-iii) |
 | [1136-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/MithranMurugavel/LeetCode/tree/master/1136-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1161-project-employees-i](https://github.com/MithranMurugavel/LeetCode/tree/master/1161-project-employees-i) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/MithranMurugavel/LeetCode/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1407-top-travellers](https://github.com/MithranMurugavel/LeetCode/tree/master/1407-top-travellers) |
 | [1670-patients-with-a-condition](https://github.com/MithranMurugavel/LeetCode/tree/master/1670-patients-with-a-condition) |
 | [1729-find-followers-count](https://github.com/MithranMurugavel/LeetCode/tree/master/1729-find-followers-count) |
