@@ -549,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1327-list-the-products-ordered-in-a-period](https://github.com/MithranMurugavel/LeetCode/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1393-capital-gainloss](https://github.com/MithranMurugavel/LeetCode/tree/master/1393-capital-gainloss) |
 | [1407-top-travellers](https://github.com/MithranMurugavel/LeetCode/tree/master/1407-top-travellers) |
+| [1517-find-users-with-valid-e-mails](https://github.com/MithranMurugavel/LeetCode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1670-patients-with-a-condition](https://github.com/MithranMurugavel/LeetCode/tree/master/1670-patients-with-a-condition) |
 | [1729-find-followers-count](https://github.com/MithranMurugavel/LeetCode/tree/master/1729-find-followers-count) |
 | [1811-fix-names-in-a-table](https://github.com/MithranMurugavel/LeetCode/tree/master/1811-fix-names-in-a-table) |
