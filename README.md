@@ -554,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1729-find-followers-count](https://github.com/MithranMurugavel/LeetCode/tree/master/1729-find-followers-count) |
 | [1811-fix-names-in-a-table](https://github.com/MithranMurugavel/LeetCode/tree/master/1811-fix-names-in-a-table) |
 | [1890-the-latest-login-in-2020](https://github.com/MithranMurugavel/LeetCode/tree/master/1890-the-latest-login-in-2020) |
+| [1907-count-salary-categories](https://github.com/MithranMurugavel/LeetCode/tree/master/1907-count-salary-categories) |
 ## Probability and Statistics
 |  |
 | ------- |
