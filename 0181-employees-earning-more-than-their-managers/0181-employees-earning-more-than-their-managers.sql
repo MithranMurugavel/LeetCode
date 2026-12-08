@@ -1,3 +1,2 @@
-# Write your MySQL query statement below
-
-select emp1.name as Employee from Employee as emp1 join Employee as emp2 ON emp2.id = emp1.managerId WHERE emp1.salary > emp2.salary
+select e1.name as Employee from Employee e1 join Employee e2 ON e2.id = e1.managerId
+where e1.salary > e2.salary;
